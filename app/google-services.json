@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367228155384",
+    "project_id": "parcialfirebase-71a45",
+    "storage_bucket": "parcialfirebase-71a45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367228155384:android:361b0823276ce49952120d",
+        "android_client_info": {
+          "package_name": "com.caromartinez.parcialfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUZl_zwsWsZzhKGFVCfh5Xgnxzj11UJzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
