@@ -21,15 +21,15 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // ✅ Inicializar Firebase
+        // Inicializar Firebase
         database = FirebaseDatabase.getInstance().getReference("retos")
 
-        // ✅ Configurar RecyclerView
+        // Configurar RecyclerView
         val adapter = RetoAdapter(listaRetos)
         binding.recyclerView.layoutManager = LinearLayoutManager(this)
         binding.recyclerView.adapter = adapter
 
-        // ✅ Botón Guardar
+        // Botón Guardar
         binding.btnGuardar.setOnClickListener {
             val texto = binding.etNombre.text.toString()
 
@@ -45,7 +45,7 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
-        // ✅ Leer datos en tiempo real
+        // Leer datos en tiempo real
         database.addValueEventListener(object : ValueEventListener {
             override fun onDataChange(snapshot: DataSnapshot) {
                 listaRetos.clear()
